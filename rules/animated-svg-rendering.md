@@ -1,0 +1,19 @@
+---
+trigger: model_decision
+description: >-
+  Authoring or editing animated SVG (SMIL/CSS) files, or rendering SVG
+  to video with Frame SVG. Applies even when the framesvg skill was not
+  explicitly invoked.
+---
+
+- Animated SVGs rendered with Frame SVG must be self-contained: SMIL +
+  CSS only, no JavaScript, no external fonts/images/stylesheets.
+- Always set a root `viewBox` matching the intended output aspect ratio.
+- Give animated elements static attributes matching their first
+  keyframe so frame 0 is presentable.
+- Looping animations (`repeatCount="indefinite"`, CSS `infinite`)
+  require an explicit render `duration`; aim for exact loop multiples.
+- MP4 output dimensions must be even numbers. Default to 60 FPS
+  (max 240; above 60 costs proportionally more credits).
+- Check the account's plan caps with `get_usage` before choosing
+  resolution: Starter up to 1920×1080, Growth up to 3840×2160.

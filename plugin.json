@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "framesvg",
+  "displayName": "Frame SVG",
+  "version": "1.0.0",
+  "description": "Render animated SMIL and CSS SVGs into MP4 or PNG video \u2014 up to 4K and 240 FPS \u2014 and check plans and credit usage from chat.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Render this animated SVG to MP4 with Frame SVG",
+    "Which Frame SVG plans are available and what do they cost?",
+    "How many Frame SVG credits do I have left?"
+  ],
+  "author": {
+    "name": "Imagnica",
+    "url": "https://framesvg.dev"
+  },
+  "homepage": "https://framesvg.dev/docs/mcp-server",
+  "repository": "https://github.com/synthronyx/framesvg-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "svg",
+    "video",
+    "animation",
+    "smil",
+    "css",
+    "mp4",
+    "rendering",
+    "mcp"
+  ]
+}

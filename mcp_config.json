@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "framesvg": {
+      "url": "https://mcp.framesvg.dev/mcp",
+      "timeoutSeconds": 600,
+      "tools": {
+        "render_svg": {
+          "eager": true
+        }
+      }
+    }
+  }
+}
