@@ -42,11 +42,11 @@ Open in Antigravity:
   for MP4), `fps` (1–240, default 60; above 60 charged proportionally),
   `duration` (seconds), `format` (`mp4` | `png`), `transparent`
   (PNG alpha).
-- **`list_plans`** — plans, prices, credit allowances, and caps.
-- **`get_usage`** — your plan, credit balance, monthly usage, and the
+- **`list_plans`** — plans, prices, and caps.
+- **`get_usage`** — your plan, wallet balance, monthly usage, and the
   resolution/FPS limits that apply to your account.
 
-Credits are charged per output second on successful renders only:
+The prepaid wallet is charged in money per output minute on successful renders only — $0.03/min at 720p, $0.09/min at 1080p, $0.18/min at 4K (₹3/₹9/₹18), minimum $0.01/₹1 per render:
 `duration × per-second rate × resolution multiplier × fps multiplier`
 (720p ×1, 1080p ×3, 4K ×6; fps above 60 scales as fps ÷ 60).
 
@@ -60,7 +60,7 @@ https://framesvg.dev/docs/api-reference
 - "Render this animated SVG to MP4 with Frame SVG"
 - "Make a 5-second looping banner animation and render it at 1080p"
 - "Which Frame SVG plans are available and what do they cost?"
-- "How many Frame SVG credits do I have left?"
+- "How much is in my Frame SVG wallet?"
 
 ## Skill
 

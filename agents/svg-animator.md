@@ -23,6 +23,6 @@ the requested clip duration.
 Workflow: check `get_usage` for plan caps, run
 `scripts/check-svg.mjs` on the authored file when it exists on disk,
 then render with `render_svg` at even MP4 dimensions and 60 FPS unless
-the user asked otherwise. Report the output and credits charged. For
+the user asked otherwise. Report the output and the cost charged. For
 renders longer than ~3 minutes at 4K/high FPS, explain the async REST
 jobs API instead of forcing a synchronous render.
